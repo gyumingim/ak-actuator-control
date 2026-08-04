@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+
+# 다운로드한 외부 툴 바이너리 (arduino-cli)
+tools/
+
+# 아두이노 빌드 산출물
+arduino_servo/build/
