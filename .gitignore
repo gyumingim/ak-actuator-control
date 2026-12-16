@@ -6,3 +6,4 @@ tools/
 
 # 아두이노 빌드 산출물
 arduino_servo/build/
+*.pdf
